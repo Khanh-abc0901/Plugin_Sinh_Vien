@@ -1,0 +1,75 @@
+/* Student Manager - Premium Table Styling */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+.sm-table-wrapper {
+    margin: 2rem 0;
+    overflow-x: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    background: #ffffff;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.sm-student-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.sm-student-table thead tr {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: #ffffff;
+    text-align: left;
+    font-weight: 600;
+}
+
+.sm-student-table th {
+    padding: 18px 24px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.sm-student-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+.sm-student-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.sm-student-table tbody tr:hover td {
+    background-color: #f8fafc;
+}
+
+.sm-student-table .mssv-cell {
+    font-weight: 600;
+    color: #4f46e5;
+}
+
+.sm-student-table .name-cell {
+    font-weight: 500;
+    color: #1e293b;
+}
+
+/* Status/No results styling */
+.sm-no-students {
+    padding: 2rem;
+    text-align: center;
+    background: #f8fafc;
+    border-radius: 12px;
+    color: #64748b;
+    font-style: italic;
+    border: 2px dashed #e2e8f0;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 640px) {
+    .sm-student-table th, .sm-student-table td {
+        padding: 12px 16px;
+    }
+}
